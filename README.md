@@ -25,6 +25,14 @@ node --test tests/search.test.mjs tests/rendered-html.test.mjs
 npm run lint
 ```
 
+`npm run build` の静的ファイルは `out/` に出力されます。
+
+## GitHub Pages への公開
+
+`main` ブランチへ変更をマージすると、GitHub Actions が静的サイトをビルドして
+GitHub Pages へ公開します。初回のみ、リポジトリの **Settings > Pages** で
+**Source** を **GitHub Actions** に設定してください。
+
 ## プログラムデータの更新
 
 Python 3と `pdfplumber` が必要です。
